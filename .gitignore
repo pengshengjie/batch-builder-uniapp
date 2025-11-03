@@ -1,0 +1,36 @@
+# 下载目录
+download/
+
+# 配置文件（包含敏感信息或本地配置）
+config.toml
+
+# Go 编译文件
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+test
+*.test
+*.out
+
+# Go 工作空间文件
+go.work
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+*.cache
+
